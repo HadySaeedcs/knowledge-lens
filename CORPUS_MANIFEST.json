@@ -1,0 +1,46 @@
+{
+  "source": "https://github.com/7ossam-amir/csai302-course",
+  "snapshot": "User-supplied csai302-course-main.zip, entries dated 2026-11-20; no commit SHA supplied",
+  "guides": [
+    {
+      "path": "labs/lab02/README.md",
+      "sha256": "4a638b55579071e70c154b12369b35c61e8d829c2fe57710f3ccab6d182cbfba",
+      "bytes": 4646
+    },
+    {
+      "path": "labs/lab03/README.md",
+      "sha256": "5769207edbd9319b89dd01675744359aad4709dc6ef1fb9f00f222857015cf66",
+      "bytes": 9895
+    },
+    {
+      "path": "labs/lab04/README.md",
+      "sha256": "0fc987a255516444b13bd39bc52644ff41f62164ee26ca821a8c8bc00d3d2530",
+      "bytes": 11783
+    },
+    {
+      "path": "labs/lab05/README.md",
+      "sha256": "ba720a7fc2eac3dddd9cb27a7164800ab7e2a383fc9c9f24442a2495d38f7a4c",
+      "bytes": 7909
+    },
+    {
+      "path": "labs/lab06/README.md",
+      "sha256": "55da1b1e456ee93547bd3468695648548a1515904e4ea3a219c1a762d6488ba4",
+      "bytes": 15461
+    },
+    {
+      "path": "labs/lab07/README.md",
+      "sha256": "13c178ebd428b181a3901da7579b7e4458e68b09d8d30bb05e82c20b1595d543",
+      "bytes": 15645
+    },
+    {
+      "path": "labs/lab08/README.md",
+      "sha256": "818ac15d65d7f30f4a4222d1fbe3ec6f566f025de82a6538a4e56b76a282ced2",
+      "bytes": 21702
+    },
+    {
+      "path": "labs/lab08/disaster_recovery_plan.md",
+      "sha256": "d8cc02a072b14cb378ab15abfdf51e650f96418b54ca0d4dbc32ffa820f38c9a",
+      "bytes": 12161
+    }
+  ]
+}

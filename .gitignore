@@ -1,0 +1,11 @@
+# Python build and local environments
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.env
+.env.*
+# Course material and verbatim retrieval output: keep local, not in public Git
+labs/
+outputs/
+*.zip

@@ -1,0 +1,7 @@
+[
+  {"id": "direct", "type": "direct factual", "question": "What is sequential flooding?", "expected_sources": ["labs/lab02/README.md"], "expected_answer": "One-time scan pages push hot pages out under LRU and Clock."},
+  {"id": "paraphrase", "type": "paraphrased", "question": "How can a reader select a visible committed version?", "expected_sources": ["labs/lab07/README.md"], "expected_answer": "MVCC retains committed versions; a reader selects the newest visible version in its snapshot."},
+  {"id": "multi", "type": "two passages", "question": "What is selectivity and what is a tombstone?", "expected_sources": ["labs/lab06/README.md", "labs/lab04/README.md"], "expected_answer": "Selectivity is the expected qualifying fraction; a tombstone is a delete marker hiding older versions."},
+  {"id": "unrelated", "type": "unrelated", "question": "Which planet has the tallest volcano?", "expected_sources": [], "expected_answer": null},
+  {"id": "misleading", "type": "unsupported premise", "question": "How does the buffer pool use blockchain mining?", "expected_sources": [], "expected_answer": null}
+]
